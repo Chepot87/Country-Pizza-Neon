@@ -33,7 +33,7 @@ html {
 body {
   font-family: 'Montserrat', sans-serif;
   background:
-    url('img/bg-main.jpg') center / cover no-repeat fixed;
+    url('img/bg-main.webp') center / cover no-repeat fixed;
   background-color: #050507;
   color: var(--text);
   overflow-x: hidden;
@@ -227,7 +227,7 @@ header {
   inset: 0;
   background:
     linear-gradient(rgba(5, 5, 7, 0.52), rgba(5, 5, 7, 0.82)),
-    url('img/hero-nightlife.jpg') center / cover no-repeat;
+    url('img/hero-nightlife.webp') center / cover no-repeat;
   z-index: -2;
   transform: scale(1.04);
 }
@@ -468,14 +468,14 @@ header {
   border: 1px solid var(--line-orange);
   background:
     linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.55)),
-    url('img/pool-room.jpg') center / cover no-repeat;
+    url('img/pool-room.webp') center / cover no-repeat;
   box-shadow: 0 0 30px rgba(255, 140, 0, 0.15), var(--shadow);
 }
 
 .visual-box.alt {
   background:
     linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.55)),
-    url('img/hero-nightlife.jpg') center / cover no-repeat;
+    url('img/hero-nightlife.webp') center / cover no-repeat;
 }
 
 .visual-overlay {
@@ -574,7 +574,7 @@ header {
   border: 1px solid var(--line-orange);
   background:
     linear-gradient(rgba(0, 0, 0, 0.60), rgba(0, 0, 0, 0.85)),
-    url('img/happy-hour.jpg') center / cover no-repeat;
+    url('img/happy-hour.webp') center / cover no-repeat;
   box-shadow: var(--shadow);
   position: relative;
   overflow: hidden;
