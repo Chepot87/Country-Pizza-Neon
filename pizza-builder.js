@@ -24,6 +24,9 @@
   const $=id=>document.getElementById('pb-'+id);
   const ns='http://www.w3.org/2000/svg';
   let size=CONFIG.sizes[0].id, selected=new Set(), order=[], editing=null, method=CONFIG.methods[0], nextId=1;
+  const storageKey='country-pizza-concept-v2';
+  try{const saved=JSON.parse(sessionStorage.getItem(storageKey)||'null');if(saved&&Array.isArray(saved.order)&&Array.isArray(saved.selected)){size=CONFIG.sizes.some(x=>x.id===saved.size)?saved.size:size;selected=new Set(saved.selected.filter(id=>CONFIG.toppings.some(t=>t.id===id)));order=saved.order.filter(p=>Number.isInteger(p.id)&&CONFIG.sizes.some(x=>x.id===p.size)&&Array.isArray(p.ids)).map(p=>({...p,ids:p.ids.filter(id=>CONFIG.toppings.some(t=>t.id===id))}));nextId=Math.max(0,...order.map(p=>p.id))+1;editing=order.some(p=>p.id===saved.editing)?saved.editing:null;method=CONFIG.methods.includes(saved.method)?saved.method:method;}}catch{}
+  function save(){try{sessionStorage.setItem(storageKey,JSON.stringify({size,selected:[...selected],order,editing,method}));}catch{}}
   const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt)n.textContent=txt;if(cls)n.className=cls;return n;};
   const button=(txt,fn,cls)=>{const b=el('button',txt,cls);b.type='button';b.addEventListener('click',fn);return b;};
   const announce=msg=>{$('status').textContent=msg;};
@@ -67,7 +70,7 @@
     $('visual').setAttribute('aria-label','Ilustración de pizza '+sizeLabel(size)+': '+detail([...selected]));
     $('draft').textContent=sizeLabel(size)+' · '+detail([...selected]);
     $('add').textContent=editing===null?'Añadir a mi orden':'Guardar cambios';
-    $('cancel').hidden=editing===null;
+    $('cancel').hidden=editing===null;save();
   }
   function resetDraft(){size=CONFIG.sizes[0].id;selected=new Set();editing=null;renderDraft();}
   $('clear').addEventListener('click',()=>{selected.clear();renderDraft();announce('Ingredientes extra eliminados.');});
@@ -96,13 +99,14 @@
     });
     methodButtons.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===method)));
     $('empty').hidden=order.length>0;$('checkout').hidden=!order.length;
-    $('count').textContent=String(order.length);$('summary').value=summary();
+    $('count').textContent=String(order.length);$('summary').value=summary();save();
   }
   $('copy').addEventListener('click',async()=>{
     if(!order.length)return;
     try{await navigator.clipboard.writeText(summary());announce('Resumen copiado.');}
     catch{ $('summary').focus();$('summary').select();try{if(document.execCommand('copy')){announce('Resumen copiado.');return;}}catch{}announce('Selecciona y copia el resumen manualmente.');}
   });
+  const current=$('current');if(current)current.addEventListener('click',()=>{const tab=document.querySelector('#flavor-tabs [aria-selected=true]');const preset=CONFIG.presets[Number(tab?.dataset.index||0)];if(!preset)return;selected=new Set(preset.ids);renderDraft();announce(preset.name+' cargada. Puedes personalizarla.');$('draft-heading').focus({preventScroll:true});document.getElementById('pizza-builder').scrollIntoView({block:'start'});});
   $('call').href=CONFIG.tel;
   $('call').textContent='Llamar '+CONFIG.phone;
   renderDraft();renderOrder();
