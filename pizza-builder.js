@@ -12,9 +12,10 @@
       ['jalapeno','Jalapeño','jalapeno',14]
     ].map(([id,label,art,count])=>({id,label,art,count})),
     presets:[
-      {name:'La Country Clásica',ids:['pepperoni']},
-      {name:'Inferno del Billar',ids:['pepperoni','chorizo','jalapeno','onion']},
-      {name:'Veggie del Jangueo',ids:['pepper','onion','mushroom','olive','tomato']},
+      {name:'La Country Classic',ids:['pepperoni']},
+      {name:'Cheese',ids:[]},
+      {name:'Inferno',ids:['pepperoni','chorizo','jalapeno','onion']},
+      {name:'Green Room',ids:['pepper','onion','mushroom','olive','tomato']},
       {name:'BBQ Game Night',ids:['chicken','onion']}
     ],
     methods:['Recoger','Comer aquí'],phone:'(787) 890-6125',tel:'tel:+17878906125'
