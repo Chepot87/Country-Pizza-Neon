@@ -1,5 +1,11 @@
 # Country Pizza Neon
 
+## Project links
+
+- GitHub (public): https://github.com/Chepot87/Country-Pizza-Neon
+- Cloudflare (Preview — redesign/cinematic-v2): https://country-pizza-neon-preview.pages.dev/
+
+
 Static restaurant website. Live: https://chepot87.github.io/Country-Pizza-Neon/.
 
 ## Asset retention — Clean Slate (2026-12-08)
