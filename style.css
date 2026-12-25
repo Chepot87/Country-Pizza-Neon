@@ -898,3 +898,14 @@ footer {
   border: 0;
   display: block;
 }
+
+
+/* Multipage foundation */
+.nav-links a[aria-current="page"] { color: var(--orange); text-decoration: underline; text-underline-offset: 6px; }
+.page-intro { padding-bottom: 0; }
+.home-explore-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.home-explore-grid .menu-card { min-height: 240px; text-decoration: none; }
+.home-card-experience { background-image: url('img/pool-room.webp'); }
+.home-card-happy { background-image: url('img/happy-hour.webp'); }
+.home-card-visit { background-image: url('img/hero-nightlife.webp'); }
+@media(max-width:760px) { .home-explore-grid { grid-template-columns: 1fr; } }
