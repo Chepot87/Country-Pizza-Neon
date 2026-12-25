@@ -879,3 +879,22 @@ footer {
     font-size: 1.2rem;
   }
 }
+
+/* ===== COMPONENT STYLES (formerly inline) ===== */
+.menu-card.menu-card-pizza { background-image: url('img/pizza.webp'); }
+.menu-card.menu-card-picadera { background-image: url('img/surtido.webp'); }
+.menu-card.menu-card-drinks { background-image: url('img/drinks.webp'); }
+.cta-box h2 .cta-neon-accent {
+  color: #ff9900;
+  text-shadow: 0 0 6px #000000, 0 0 12px #00eaff;
+}
+.map-container {
+  margin-top: 40px;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.map-container .map-frame {
+  border: 0;
+  display: block;
+}
