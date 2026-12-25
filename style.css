@@ -909,3 +909,13 @@ footer {
 .home-card-happy { background-image: url('img/happy-hour.webp'); }
 .home-card-visit { background-image: url('img/hero-nightlife.webp'); }
 @media(max-width:760px) { .home-explore-grid { grid-template-columns: 1fr; } }
+
+/* Daytime dining and route experience */
+.day-panel {display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:center;margin-top:28px;padding:clamp(20px,4vw,38px);border:1px solid var(--line-orange);border-radius:28px;background:linear-gradient(135deg,rgba(255,140,0,.09),rgba(0,170,255,.05));}
+.day-panel .section-copy {margin-bottom:14px;}
+.route-photo {min-height:260px;border-radius:20px;background:linear-gradient(0deg,rgba(0,0,0,.35),transparent),url('img/billar.webp') center/cover;}
+.pizza-varieties {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;}
+.home-card-experience {background-image:url('img/billar.webp');}
+.home-card-happy {background-image:url('img/drinks-night.webp');}
+.home-card-visit {background-image:url('img/bar-area.webp');}
+@media(max-width:760px){.day-panel{grid-template-columns:1fr;}.pizza-varieties{grid-template-columns:repeat(2,minmax(0,1fr));}}
