@@ -977,6 +977,8 @@ section[id], main[id] { scroll-margin-top:130px; }
 .menu-card-content {position:relative;z-index:1;}
 .visual-box::before,.happy-panel::before,.route-photo::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.56),rgba(0,0,0,.12));pointer-events:none;}
 .happy-panel::before {background:linear-gradient(180deg,rgba(0,0,0,.84),rgba(0,0,0,.94));}
+/* Keep photographs beneath their contrast scrims, not above them. */
+.visual-box .photo-bg,.happy-panel .photo-bg,.route-photo .photo-bg {z-index:-2;}
 .visual-box.alt .visual-overlay {background:rgba(0,0,0,.84);}
 .visual-box.alt .visual-overlay p,.happy-panel p {color:#f5f5f5;}
 .visual-box:not(.alt) .photo-bg {object-position:center 64%;}
