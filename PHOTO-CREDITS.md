@@ -1,5 +1,5 @@
 # Authentic photography — Country Pizza (preview)
-Selected from Chepo's supplied ZIP and `REGISTRO-ORIGEN.md` (Musa, 2026-12-25). Originals remain unchanged. Website derivatives are responsive WebP; the social card is a 1200×630 JPEG with AI-generated decorative artwork inspired by the restaurant logo and Puerto Rican flag. The original archive remains on Chepo's computer.
+Selected from Chepo's supplied ZIP and `REGISTRO-ORIGEN.md` (Musa, 2026-12-25). Originals remain unchanged. Website derivatives are responsive WebP; the social card is a 1200×630 JPEG with AI-generated decorative artwork inspired by the restaurant logo and Puerto Rican flag painted on wood. The original archive remains on Chepo's computer.
 
 **Release gate:** Chepo authorized development/preview. Before merging/public launch, resolve reuse of visitor photos (permission/credit or replace with family photos) and identifiable persons as appropriate. Photo dates are production context, not statements of current menu or programming. Old telephone/price signage is excluded.
 
