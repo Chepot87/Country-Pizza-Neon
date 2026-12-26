@@ -226,8 +226,7 @@ header {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(rgba(5, 5, 7, 0.52), rgba(5, 5, 7, 0.82)),
-    url('img/hero-nightlife.webp') center / cover no-repeat;
+    linear-gradient(rgba(5, 5, 7, 0.52), rgba(5, 5, 7, 0.82));
   z-index: -2;
   transform: scale(1.04);
 }
@@ -467,15 +466,13 @@ header {
   position: relative;
   border: 1px solid var(--line-orange);
   background:
-    linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.55)),
-    url('img/pool-room.webp') center / cover no-repeat;
+    linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.55));
   box-shadow: 0 0 30px rgba(255, 140, 0, 0.15), var(--shadow);
 }
 
 .visual-box.alt {
   background:
-    linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.55)),
-    url('img/hero-nightlife.webp') center / cover no-repeat;
+    linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.55));
 }
 
 .visual-overlay {
@@ -573,8 +570,7 @@ header {
   border-radius: 30px;
   border: 1px solid var(--line-orange);
   background:
-    linear-gradient(rgba(0, 0, 0, 0.60), rgba(0, 0, 0, 0.85)),
-    url('img/happy-hour.webp') center / cover no-repeat;
+    linear-gradient(rgba(0, 0, 0, 0.60), rgba(0, 0, 0, 0.85));
   box-shadow: var(--shadow);
   position: relative;
   overflow: hidden;
@@ -881,9 +877,9 @@ footer {
 }
 
 /* ===== COMPONENT STYLES (formerly inline) ===== */
-.menu-card.menu-card-pizza { background-image: url('img/pizza.webp'); }
-.menu-card.menu-card-picadera { background-image: url('img/surtido.webp'); }
-.menu-card.menu-card-drinks { background-image: url('img/drinks.webp'); }
+
+
+
 .cta-box h2 .cta-neon-accent {
   color: #ff9900;
   text-shadow: 0 0 6px #000000, 0 0 12px #00eaff;
@@ -905,19 +901,19 @@ footer {
 .page-intro { padding-bottom: 0; }
 .home-explore-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
 .home-explore-grid .menu-card { min-height: 240px; text-decoration: none; }
-.home-card-experience { background-image: url('img/pool-room.webp'); }
-.home-card-happy { background-image: url('img/happy-hour.webp'); }
-.home-card-visit { background-image: url('img/hero-nightlife.webp'); }
+
+
+
 @media(max-width:760px) { .home-explore-grid { grid-template-columns: 1fr; } }
 
 /* Daytime dining and route experience */
 .day-panel {display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:center;margin-top:28px;padding:clamp(20px,4vw,38px);border:1px solid var(--line-orange);border-radius:28px;background:linear-gradient(135deg,rgba(255,140,0,.09),rgba(0,170,255,.05));}
 .day-panel .section-copy {margin-bottom:14px;}
-.route-photo {min-height:260px;border-radius:20px;background:linear-gradient(0deg,rgba(0,0,0,.35),transparent),url('img/billar.webp') center/cover;}
+.route-photo {min-height:260px;border-radius:20px;background:linear-gradient(0deg,rgba(0,0,0,.35),transparent);}
 .pizza-varieties {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;}
-.home-card-experience {background-image:url('img/billar.webp');}
-.home-card-happy {background-image:url('img/drinks-night.webp');}
-.home-card-visit {background-image:url('img/bar-area.webp');}
+
+
+
 @media(max-width:760px){.day-panel{grid-template-columns:1fr;}.pizza-varieties{grid-template-columns:repeat(2,minmax(0,1fr));}}
 
 /* Official-site navigation, contact and accessibility refinements */
@@ -934,7 +930,7 @@ footer {
 .hero-note a, .footer-wrap p a { text-decoration:underline; text-underline-offset:3px; }
 .hours-note { display:inline-block; font-weight:700; color:var(--text); margin-top:8px; }
 .hours-note:first-child { margin-top:0; }
-.happy-panel { background-image:linear-gradient(rgba(0,0,0,.77),rgba(0,0,0,.94)),url('img/happy-hour.webp'); }
+.happy-panel { background-image:linear-gradient(rgba(0,0,0,.77),rgba(0,0,0,.94)); }
 .happy-panel .cta-actions { margin-top:22px; }
 .visual-overlay, .gallery-caption { background:rgba(0,0,0,.76); }
 .btn-primary { color:#08080a; }
@@ -971,3 +967,30 @@ section[id], main[id] { scroll-margin-top:130px; }
   .marquee { flex-wrap:wrap; white-space:normal; gap:12px 24px; justify-content:center; }
   .marquee span:nth-child(n+7) { display:none; }
 }
+
+/* Authentic photography, existing neon composition */
+.hero-photo {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 50%;z-index:-3;}
+.hero::before {background:linear-gradient(90deg,rgba(5,5,7,.83),rgba(5,5,7,.55)),linear-gradient(0deg,rgba(5,5,7,.78),transparent 70%);}
+.menu-card,.visual-box,.happy-panel,.route-photo {position:relative;isolation:isolate;overflow:hidden;background-color:#111116;}
+.photo-bg {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;}
+.menu-card::before {z-index:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.88));}
+.menu-card-content {position:relative;z-index:1;}
+.visual-box::before,.happy-panel::before,.route-photo::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.56),rgba(0,0,0,.12));pointer-events:none;}
+.happy-panel::before {background:linear-gradient(180deg,rgba(0,0,0,.84),rgba(0,0,0,.94));}
+.visual-box.alt .visual-overlay {background:rgba(0,0,0,.84);}
+.visual-box.alt .visual-overlay p,.happy-panel p {color:#f5f5f5;}
+.visual-box:not(.alt) .photo-bg {object-position:center 64%;}
+.home-card-visit .photo-bg,.route-photo .photo-bg {object-position:center;}
+.archive-photo {width:100%;max-height:240px;aspect-ratio:4/3;object-fit:cover;object-position:center 60%;border-radius:16px;margin-bottom:16px;}
+.photo-note {font-size:.76rem!important;color:#ddd!important;margin-top:10px;line-height:1.5;}
+.visit-photo-pair {display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px;}
+.visit-photo-pair figure {margin:0;border:1px solid var(--line-orange);border-radius:22px;overflow:hidden;background:#101013;}
+.visit-photo {width:100%;height:clamp(220px,32vw,380px);object-fit:cover;object-position:center;}
+.visit-photo-pair figure:nth-child(2) .visit-photo {object-position:center 45%;}
+.visit-photo-pair figcaption {padding:14px 18px;font-size:.85rem;color:var(--muted);}
+.verified-hours {display:grid;gap:10px;margin:12px 0 0;}
+.verified-hours dt {font-weight:700;color:var(--text);font-size:.85rem;}
+.verified-hours dd {font-size:.86rem;line-height:1.6;color:var(--muted);margin:0;overflow-wrap:anywhere;}
+.schedule-details {margin-top:14px;}
+.schedule-details summary {cursor:pointer;color:var(--orange);font-weight:700;}
+@media(max-width:760px){.visit-photo-pair{grid-template-columns:1fr;}.hero-photo{object-position:center;}.archive-photo{max-height:220px;}}

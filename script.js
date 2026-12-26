@@ -146,7 +146,37 @@ const translations = new Map(Object.entries({
   "Happy Hour | Country Pizza en Aguadilla, PR": "Happy Hour | Country Pizza in Aguadilla, PR",
   "Happy Hour en distintos días de la semana. Consulta las promociones vigentes en nuestras redes oficiales.": "Happy hour on different days of the week. See current promotions on our official social accounts.",
   "Horarios y ubicación | Country Pizza en Aguadilla, PR": "Hours and Location | Country Pizza in Aguadilla, PR",
-  "Visita Country Pizza en PR-110, Aguadilla, Puerto Rico. Horarios, ubicación, llamada directa y servicios.": "Visit Country Pizza on PR-110, Aguadilla, Puerto Rico. Hours, location, direct phone and services."
+  "Visita Country Pizza en PR-110, Aguadilla, Puerto Rico. Horarios, ubicación, llamada directa y servicios.": "Visit Country Pizza on PR-110, Aguadilla, Puerto Rico. Hours, location, direct phone and services.",
+  "Vista exterior de Country Pizza de día": "Daytime exterior of Country Pizza",
+  "Letrero iluminado de Country Pizza de noche": "Illuminated Country Pizza sign at night",
+  "Pizza servida junto a las mesas de billar": "Pizza served beside the pool tables",
+  "Dos pizzas ovaladas en una caja": "Two oval pizzas in a box",
+  "Plato criollo en bandeja, fotografía de archivo": "Puerto Rican lunch on a tray, archive photo",
+  "Tostones con carne frita, fotografía de archivo": "Fried plantains and fried meat, archive photo",
+  "Mesas azules de billar y pantallas en el interior": "Blue pool tables and screens inside",
+  "Vista amplia del interior con mesas de billar": "Wide interior view with pool tables",
+  "Mesa de billar roja con bolas y taco": "Red pool table with balls and cue",
+  "Barra con pantallas de televisión": "Bar with television screens",
+  "Barra con botellas, luces y bola disco": "Bar with bottles, lights and a disco ball",
+  "Cubeta de cervezas en la barra": "Bucket of beer at the bar",
+  "Horario completo": "Full opening hours",
+  "Country Pizza. Un clásico de la 110 en Aguadilla. Hecho por": "Country Pizza. A Route 110 classic in Aguadilla. Built by",
+  "De lunes a viernes, de 10:30 AM a 2:00 PM, disfruta un almuerzo criollo con ese sabor de aquí.": "Monday through Friday, 10:30 AM to 2:00 PM, enjoy a Puerto Rican lunch with local flavor.",
+  "Foto de archivo (2019) · Consulta el menú del día.": "Archive photo (2019) · Check today's menu.",
+  "Distintos eventos deportivos en pantallas grandes, según la programación del día.": "Different sports events on big screens, depending on the day's schedule.",
+  "Consulta las promociones vigentes y su disponibilidad en las redes oficiales de Country Pizza, Aguadilla.": "Check current promotions and availability on Country Pizza's official social accounts in Aguadilla.",
+  "Consulta las promociones vigentes en nuestras redes. Los especiales pueden variar según el día.": "Check current promotions on our social accounts. Specials may vary by day.",
+  "Consulta disponibilidad y horarios": "Check availability and hours",
+  "Country Pizza en Aguadilla, con el letrero iluminado de noche": "Country Pizza in Aguadilla with its illuminated sign at night",
+  "Abiertos todos los días. Almuerzo criollo de lunes a viernes, 10:30 AM a 2:00 PM.": "Open daily. Puerto Rican lunch Monday through Friday, 10:30 AM to 2:00 PM.",
+  "Foto de archivo (2017). Consulta disponibilidad.": "Archive photo (2017). Check availability.",
+  "Un clásico de la 110 en Aguadilla, con buena música, buen ambiente y la tradición de recibir a nuestra gente.": "A Route 110 classic in Aguadilla, with good music, good vibes and a tradition of welcoming our community.",
+  "Luces, bebidas, deportes, billar y buena música: así se disfruta el ambiente nocturno. Fotografías de Country Pizza tomadas en diferentes momentos.": "Lights, drinks, sports, pool and good music: enjoy the nightlife atmosphere. Photos of Country Pizza taken on different dates.",
+  "Bebidas en la barra": "Drinks at the bar",
+  "El ambiente de Country": "The Country atmosphere",
+  "Un espacio para compartir y disfrutar.": "A place to get together and enjoy.",
+  "Fachada de día · Foto del negocio, 2022": "Daytime exterior · Business photo, 2022",
+  "Nuestro letrero de noche · 2024": "Our illuminated sign at night · 2024"
 }));
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
@@ -166,7 +196,7 @@ while (walker.nextNode()) {
   if (english) textEntries.push({node, original, english});
 }
 const attributeEntries = [];
-for (const el of document.querySelectorAll('[aria-label], [alt], iframe[title], meta[name="description"], meta[property="og:title"], meta[property="og:description"]')) {
+for (const el of document.querySelectorAll('[aria-label], [alt], iframe[title], meta[name="description"], meta[property="og:title"], meta[property="og:description"], meta[property="og:image:alt"], meta[name="twitter:title"], meta[name="twitter:description"], meta[name="twitter:image:alt"]')) {
   for (const attr of ['aria-label', 'alt', 'title', 'content']) {
     const original = el.getAttribute(attr);
     if (original && translations.has(original)) {
