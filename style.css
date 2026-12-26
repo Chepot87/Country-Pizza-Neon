@@ -954,7 +954,13 @@ section[id], main[id] { scroll-margin-top:130px; }
   .hero-stats { grid-template-columns:1fr; }
   .time-row { flex-wrap:wrap; gap:6px; }
   .gallery-grid { grid-auto-rows:minmax(230px,auto); }
-  body { background-attachment:scroll; }
+  body {
+    background-image: linear-gradient(rgba(5,5,7,.42), rgba(5,5,7,.42)), url('img/bg-mobile-wood.webp');
+    background-position: center top, center top;
+    background-size: 100% 100%, 100% auto;
+    background-repeat: no-repeat, repeat-y;
+    background-attachment: scroll, scroll;
+  }
   section[id], main[id] { scroll-margin-top:190px; }
 }
 @media(max-width:380px) {
