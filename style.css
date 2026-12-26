@@ -996,3 +996,21 @@ section[id], main[id] { scroll-margin-top:130px; }
 .schedule-details {margin-top:14px;}
 .schedule-details summary {cursor:pointer;color:var(--orange);font-weight:700;}
 @media(max-width:760px){.visit-photo-pair{grid-template-columns:1fr;}.hero-photo{object-position:center;}.archive-photo{max-height:220px;}}
+
+/* Food navigation: two real food photographs, separate from the atmosphere card. */
+.home-card-food .food-photo-pair {
+  position:absolute; inset:0; display:grid;
+  grid-template-columns:minmax(0,56fr) minmax(0,44fr); grid-template-rows:minmax(0,1fr); gap:2px; z-index:-1;
+  background:#20140e;
+}
+.home-card-food .food-photo-pair img {
+  display:block; min-width:0; min-height:0; width:100%; height:100%;
+  object-fit:cover; object-position:center;
+}
+.home-card-food .food-photo-pair img:first-child { object-position:center 28%; }
+.home-card-food::before { background:linear-gradient(180deg,rgba(0,0,0,.02) 12%,rgba(0,0,0,.34) 52%,rgba(0,0,0,.94) 100%); }
+/* Four food categories form a balanced 2×2 layout on desktop. */
+.food-menu-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.food-menu-grid .menu-card-pizza .photo-bg { object-position:center 25%; }
+.food-menu-grid .menu-card-calzones .photo-bg { object-position:center; }
+@media(max-width:760px) { .food-menu-grid { grid-template-columns:1fr; } }
