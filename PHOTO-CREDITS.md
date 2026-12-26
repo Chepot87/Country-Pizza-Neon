@@ -1,12 +1,12 @@
 # Authentic photography — Country Pizza (preview)
-Selected from Chepo's supplied ZIP and `REGISTRO-ORIGEN.md` (Musa, 2026-12-25). Originals remain unchanged. Website derivatives are responsive WebP; the social card is a 1200×630 JPEG based on the real night-sign photo. The original archive remains on Chepo's computer.
+Selected from Chepo's supplied ZIP and `REGISTRO-ORIGEN.md` (Musa, 2026-12-25). Originals remain unchanged. Website derivatives are responsive WebP; the social card is a 1200×630 JPEG with AI-generated decorative artwork inspired by the restaurant logo and Puerto Rican flag. The original archive remains on Chepo's computer.
 
 **Release gate:** Chepo authorized development/preview. Before merging/public launch, resolve reuse of visitor photos (permission/credit or replace with family photos) and identifiable persons as appropriate. Photo dates are production context, not statements of current menu or programming. Old telephone/price signage is excluded.
 
 | Asset | Source | Photographer | Date | Used in |
 |---|---|---|---|---|
 | facade-day | Facebook cover | Country Pizza (per supplied register) | 2022-07-25 | Home/Experience route; Home visit card; Visítanos |
-| sign-night | Google Maps | Yarani M. | 2024-11 | Visítanos and OG/Twitter cover |
+| sign-night | Google Maps | Yarani M. | 2024-11 | Visítanos and previous OG/Twitter cover |
 | pizza-slices | Google Maps | Isaac Laboy | 2026-03 | Retained asset; no longer shown in Home food card |
 | pizza-oval | Google Maps | Lisa Vega | 2025-05 | Menú — two calzones, product identified by Chepo |
 | pizza-half | Google Maps | Lisa Vega | 2025-05 | Home food card and Menú — crop of half pepperoni/half combination pizza |
